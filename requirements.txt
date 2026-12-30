@@ -1,0 +1,7 @@
+numpy>=1.23
+pandas>=2.0
+scipy>=1.10
+pyarrow>=12
+xlsxwriter>=3.0
+openpyxl>=3.1
+pytest>=7
